@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home](YALL)
 * [Setup](Setup)
 * [Subsystems](Subsystems)
 * [Logging](Logging)
