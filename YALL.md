@@ -1,0 +1,1 @@
+YALL is a subsystems based logging library. It allow to handle multiple ways to log message for differents parts of an application thanks to subsystems creation.
