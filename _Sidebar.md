@@ -3,5 +3,5 @@
 * [Subsystems](Subsystems)
 * [Logging](Logging)
 * [Call](Call)
-* [CPP] (CPP)
-* [Debugging] (Debugging)
+* [CPP](CPP)
+* [Debugging](Debugging)
